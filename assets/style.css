@@ -1,0 +1,74 @@
+/* Reset Dasar */
+* {
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --coral: #FF9A86;
+    --peach: #FFB399;
+    --light-bg: #fdfdfd;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Container untuk Box Login/Register */
+.auth-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.auth-box {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Styling Input agar Rapi */
+.auth-input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1.5px solid #eee;
+    border-radius: 12px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.auth-input:focus {
+    border-color: var(--coral);
+}
+
+/* TOMBOL OVAL CORAL (Sesuai Permintaan) */
+.btn-kitty {
+    width: 100%;
+    background-color: var(--coral);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 50px; /* Membuat bentuk Oval Sempurna */
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 154, 134, 0.3);
+}
+
+.btn-kitty:hover {
+    background-color: var(--peach);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 154, 134, 0.5);
+}
